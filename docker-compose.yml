@@ -1,0 +1,16 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      STORE_INTEL_DB: /data/store_intel.db
+      STORE_LAYOUT_PATH: /app/data/store_layout.json
+      POS_PATH: /app/POS - sample transactionsb1e826f.csv
+    volumes:
+      - store-intel-data:/data
+      - .:/app
+    command: uvicorn store_intel.api:app --host 0.0.0.0 --port 8000 --reload
+
+volumes:
+  store-intel-data:

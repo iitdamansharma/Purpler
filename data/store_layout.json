@@ -1,0 +1,113 @@
+{
+  "stores": [
+    {
+      "store_id": "ST1076",
+      "name": "Store 1",
+      "city": "Mumbai",
+      "open_hours": {
+        "start": "10:00",
+        "end": "22:00"
+      },
+      "cameras": [],
+      "zones": [
+        {
+          "zone_id": "entrance",
+          "name": "Entrance",
+          "camera_id": "CAM1"
+        },
+        {
+          "zone_id": "PURPLLE_MUM_1076_Z01",
+          "name": "Left Shelf",
+          "camera_id": "CAM2"
+        },
+        {
+          "zone_id": "PURPLLE_MUM_1076_Z02",
+          "name": "Center Display",
+          "camera_id": "CAM3"
+        },
+        {
+          "zone_id": "PURPLLE_MUM_1076_Z03",
+          "name": "Lipstick Aisle",
+          "camera_id": "CAM4"
+        },
+        {
+          "zone_id": "PURPLLE_MUM_1076_Z_BILLING_01",
+          "name": "Billing Counter Queue",
+          "camera_id": "PURPLLE_MUM_1076_CAM6"
+        }
+      ]
+    },
+    {
+      "store_id": "ST1008",
+      "name": "Store 2",
+      "city": "Unknown",
+      "open_hours": {
+        "start": "10:00",
+        "end": "22:00"
+      },
+      "cameras": [
+        {
+          "camera_id": "entry_1",
+          "file": "Store 2/entry 1.mp4",
+          "role": "entry",
+          "coverage": ["entrance"],
+          "entry_line": {
+            "orientation": "horizontal",
+            "position_ratio": 0.55,
+            "entry_direction": "down"
+          }
+        },
+        {
+          "camera_id": "entry_2",
+          "file": "Store 2/entry 2.mp4",
+          "role": "entry",
+          "coverage": ["entrance"],
+          "entry_line": {
+            "orientation": "horizontal",
+            "position_ratio": 0.55,
+            "entry_direction": "down"
+          }
+        },
+        {
+          "camera_id": "main_floor",
+          "file": "Store 2/zone.mp4",
+          "role": "zone",
+          "coverage": ["main_floor", "trial_zone", "promo_zone"]
+        },
+        {
+          "camera_id": "billing_area",
+          "file": "Store 2/billing_area.mp4",
+          "role": "billing",
+          "coverage": ["billing"]
+        }
+      ],
+      "zones": [
+        {
+          "zone_id": "entrance",
+          "name": "Entrance",
+          "camera_id": "entry_1"
+        },
+        {
+          "zone_id": "main_floor",
+          "name": "Main Floor",
+          "camera_id": "main_floor"
+        },
+        {
+          "zone_id": "trial_zone",
+          "name": "Trial Zone",
+          "camera_id": "main_floor"
+        },
+        {
+          "zone_id": "promo_zone",
+          "name": "Promo Zone",
+          "camera_id": "main_floor"
+        },
+        {
+          "zone_id": "billing",
+          "name": "Billing Area",
+          "camera_id": "billing_area"
+        }
+      ]
+    }
+  ]
+}
